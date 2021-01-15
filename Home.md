@@ -22,3 +22,9 @@ lets go for a walk after lunch and have some fun
 ![cars](https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/bugatti-chiron-pur-sport-106-1582836604.jpg)
 
 ![CARS](https://github.com/Sachin-Wadeyar/Demo1/blob/main/download.jpg?raw=true)
+
+
+|SL No.|Day|Month|
+|------|---|-----|
+|1|Sunday|January|
+|2|Saturday|March|
